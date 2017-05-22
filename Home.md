@@ -2,10 +2,10 @@
 
 Annotator has been incubating since 2016-08-30 following this [[proposal|Proposal]] ([original location](https://wiki.apache.org/incubator/AnnotatorProposal)).
 
-## Planning
+## [[Planning|Planning]]
 
-The Planning page has our basic road map (for now). Please send your feedback to the dev@ list! We'd love to hear from you!
+The [[Planning page|Planning]] has our basic road map (for now). Please send your feedback to the dev@ list! We'd love to hear from you!
 
-## Promising Demos
+## Promising [[Demos|Demos]]
 
-We're going to need some Promising Demos to entice the passerby.
+We're going to need some Promising [[Demos|Demos]] to entice the passerby.
