@@ -1,6 +1,6 @@
 > Apache Annotator provides annotation enabling code for browsers, servers, and humans.
 
-Annotator has been incubating since 2016-08-30 following this proposal ([original location](https://wiki.apache.org/incubator/AnnotatorProposal)).
+Annotator has been incubating since 2016-08-30 following this [[proposal|Proposal]] ([original location](https://wiki.apache.org/incubator/AnnotatorProposal)).
 
 ## Planning
 
