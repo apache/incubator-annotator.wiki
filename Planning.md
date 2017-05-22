@@ -11,7 +11,7 @@ The foundation laid by Annotator.js, the Open Annotation Community Group, the We
 
 **selector.js** - manipulates [Web Annotation Selectors](https://www.w3.org/TR/annotation-model/#selectors) and their connection/relationship to the DOM
 
-*    wraps [Randall Leeds](/confluence/display/~randall) [`dom-anchor*` libraries](https://github.com/tilgovi?utf8=%E2%9C%93&tab=repositories&q=dom-anchor&type=&language=) in a single interface
+*    wraps [Randall Leeds](https://github.com/tilgovi) [`dom-anchor*` libraries](https://github.com/tilgovi?utf8=%E2%9C%93&tab=repositories&q=dom-anchor&type=&language=) in a single interface
 *   can return DOM Range(s) based on contained Selectors
 *   can add alternate Selectors
 *   can determine if Selector is "orphaned" (unable to be re-anchored)
