@@ -10,7 +10,7 @@ The Annotator community seeks to build a foundational set of libraries under a l
 
 ### Background
 
-Annotator.js was originally created by Open Knowledge (formerly The Open Knowledge Foundation) to provide annotation over works by Shakespeare. Since that time, Annotator has found its way into a wide range of browser-based annotation systems such as [Hypothes.is](http://Hypothes.is), [LacunaStories](https://wiki.apache.org/incubator/LacunaStories).com, and various academic, publishing, and scientific research projects. 
+Annotator.js was originally created by Open Knowledge (formerly The Open Knowledge Foundation) to provide annotation over works by Shakespeare. Since that time, Annotator has found its way into a wide range of browser-based annotation systems such as [Hypothes.is](http://Hypothes.is), [LacunaStories.com](http://LacunaStories.com), and various academic, publishing, and scientific research projects. 
 
 Sadly, this increased usage has primarily happened in forks of the main code or through copy-left licensed plugins that prevent their use by many community members. 
 
