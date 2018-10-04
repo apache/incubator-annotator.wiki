@@ -29,7 +29,7 @@ The foundation laid by Annotator.js, the Open Annotation Community Group, the We
 
 ### Web Annotation on the Server
 
-Examine list of available [Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/) Servers mentioned in the [Proposal](/confluence/display/ANNO/Annotator+Proposal). Pick one. Iterate.
+Examine list of available [Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/) Servers mentioned in the [Proposal](https://github.com/apache/incubator-annotator/wiki/Proposal). Pick one. Iterate.
 
 #### Web Annotation Elsewhere
 
