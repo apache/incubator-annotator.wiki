@@ -50,7 +50,7 @@ Community calls had been being done every 3-6 months with reports of the calls o
 
 Most activity within the project happens on the mailing list. There is also a relatively inactive #annotator channel on [irc.freenode.net](http://irc.freenode.net). The website is primarily for promotion and includes promotion of community plugins and showcases projects using Annotator. Documentation is published on [readthedocs.org](http://readthedocs.org) and linked to from the website. 
 
-There are many Annotator and W3C Annotation Data Model related projects found on [GitHub](https://wiki.apache.org/incubator/GitHub). Our objective would be to invite these communities to join this collaborative community with the hope of greater stability and community longevity. 
+There are many Annotator and W3C Annotation Data Model related projects found on GitHub. Our objective would be to invite these communities to join this collaborative community with the hope of greater stability and community longevity. 
 
 #### Core Developers
 
@@ -58,14 +58,12 @@ The 3 primary committers to the project are Nick Stenning of The Hypothesis Proj
 
 Other currently active community members include: 
 
-*   Andrew Magliozzi of [FinalsClub](https://wiki.apache.org/incubator/FinalsClub).org 
-
+*   Andrew Magliozzi of FinalsClub.org
     *   Andrew drives the scheduling of community calls, is active on the mailing list, and encourages progress within the project and community 
 *   Benjamin Young of Wiley (also formerly of The [Hypothes.is](http://Hypothes.is) Project) 
     *   an Apache CouchDB commiter 
     *   co-editor of the Web Annotation Data Model 
-*   Oliver Sauter of [WordBrain](https://wiki.apache.org/incubator/WordBrain) 
-
+*   Oliver Sauter of [WorldBrain](http://worldbrain.io/)
     *   active advocate for Annotator and the growth of the annotation community 
 
 Other committers have contributed significant amounts of code, content, or issues and discussions, but are currently (in the last 3-6 months) less active on the project. However, at recent annotation related conferences the scale of the plugin, fork, and ancillary project activity was shown to be much higher than what was apparent from activity on the main Annotator mailing list--in part due to community fracturing...something we hope to fix with joining the ASF. 
@@ -92,7 +90,7 @@ As such, the Annotator project has begun the process of becoming an Apache proje
 
 Annotator was established as an Open Source project in 2011 with it's first, v0.0.1 release being made on January 1st of that year: [https://github.com/openannotation/annotator/releases/tag/v0.0.1](https://github.com/openannotation/annotator/releases/tag/v0.0.1) 
 
-The project has continued since that time as an open source project developed on [GitHub](https://wiki.apache.org/incubator/GitHub). The community has grown in diversity since that time and was moved into a separate "openannotation" [GitHub](https://wiki.apache.org/incubator/GitHub) organization (from the original "okfn" [GitHub](https://wiki.apache.org/incubator/GitHub) organization) in 2014 in an effort to increase community involvement and diversity. 
+The project has continued since that time as an open source project developed on GitHub. The community has grown in diversity since that time and was moved into a separate ["openannotation" GitHub organization](http://github.com/openannotation/) (from the original ["okfn" GitHub organization](http://github.com/okfn/) in 2014 in an effort to increase community involvement and diversity. 
 
 Each of the core committers have worked on and created open source software for themselves or various organizations for the greater than 5 years. Two of the contributors mentioned above also have greater than 5 years contributor experience at the ASF and are both now core committers to a top-level project (Apache CouchDB). 
 
@@ -112,9 +110,9 @@ In the past, contributors to Annotator project were solely from The [Hypothes.is
 
 #### Relationships with Other Apache Projects
 
-The Annotator community also provides an annotation storage system ("annotator-store") built upon [ElasticSearch](https://wiki.apache.org/incubator/ElasticSearch). There are compatible implementations of that API built on various storage systems (including Apache CouchDB), and the community would encourage the creation of other compatible storage systems built upon other Apache storage projects. 
+The Annotator community also provides an annotation storage system ("annotator-store") built upon ElasticSearch. There are compatible implementations of that API built on various storage systems (including Apache CouchDB), and the community would encourage the creation of other compatible storage systems built upon other Apache storage projects. 
 
-Additionally, Annotator is a [JavaScript](https://wiki.apache.org/incubator/JavaScript) library which could serve any of the various CMS projects within Apache. 
+Additionally, Annotator is a JavaScript library which could serve any of the various CMS projects within Apache. 
 
 The roadmap for Annotator also includes compatibility with the Web Annotation Data Model which is a JSON-LD serialization of an RDF-based data model for annotation. The growing number of RDF-focused Apache projects could take advantage of and contribute to the creation of these features. 
 
@@ -182,13 +180,13 @@ Additionally, there is a growing list of forks, plugins, and related tooling cre
 
 ### Source and Intellectual Property Submission Plan
 
-Our primary goal is to aggregate communities that center around annotation. We intend to focus our initial work on a [JavaScript](https://wiki.apache.org/incubator/JavaScript)-based library built from Randall Leeds dom-anchor-* libraries (single owner copyright; MIT licensed) and potentially reusing code from Annotator (mixed owner copyright; MIT & GPL dual-licensed). 
+Our primary goal is to aggregate communities that center around annotation. We intend to focus our initial work on a JavaScript-based library built from Randall Leeds dom-anchor-* libraries (single owner copyright; MIT licensed) and potentially reusing code from Annotator (mixed owner copyright; MIT & GPL dual-licensed). 
 
 The Annotator community has a stated copyright owner of "The Annotator Community." All contributions are believed to have been made "in kind" and the copyright owned by the various contributors. The three primary committers have stated a willingness to donate their contributions to the Apache Software Foundation and the minimal parts with copyright owned by others will likely be rewritten. Though we also hope to engage these individuals to join the combined efforts being made at the ASF. 
 
 The annotator-store project is under a clearer, single BSD license. The copyright holder is stated to be the Open Knowledge Foundation with the years 2010-2012\. It is likely that this code will only be used for reference or via library inclusion and not directly developed upon within the ASF. 
 
-An earlier process was undertaken to collect re-licensing permission from known contributors via the existing mailing list and [GitHub](https://wiki.apache.org/incubator/GitHub) issues--using a model similar to Twitter's when it relicensed Bootstrap. General agreement was reached, but no decisive actions were taken as many contributors of smaller amounts of code were no longer reachable. 
+An earlier process was undertaken to collect re-licensing permission from known contributors via the existing mailing list and GitHub issues--using a model similar to Twitter's when it relicensed Bootstrap. General agreement was reached, but no decisive actions were taken as many contributors of smaller amounts of code were no longer reachable. 
 
 We hope to engage the various plugin and fork authors along with similar annotation projects to engage future work under a shared license and developed within The Apache Way. The contribution of specific code to this project or its future deliverables will be handled individually by the community over the course of the project. 
 
@@ -196,7 +194,7 @@ One core goal of bringing the community to the ASF is to avoid this confused lic
 
 ### External Dependencies
 
-Annotator depends on the following [JavaScript](https://wiki.apache.org/incubator/JavaScript) modules from NPM: 
+Annotator depends on the following JavaScript modules from NPM: 
 
 *   backbone-extend-standalone - MIT 
 *   browserify-shim - MIT 
@@ -215,7 +213,7 @@ annotator-store depends on the following Python modules:
 *   iso8601 - MIT 
 *   six - MIT 
 
-[MongoServer](https://wiki.apache.org/incubator/MongoServer) (a Web Annotation Platform implementation) is a single owner project currently licensed under the Apache License 2.0\. 
+MongoServer (a Web Annotation Platform implementation) is a single owner project currently licensed under the Apache License 2.0.
 
 Randall Leeds dom-anchor-* libraries are all licensed under the MIT and include these dependencies: 
 
@@ -242,7 +240,7 @@ Note: the Annotator community currently uses a single list hosted by Open Knowle
 
 *   [https://git-wip-us.apache.org/repos/asf/incubator-annotator.git](https://git-wip-us.apache.org/repos/asf/incubator-annotator.git) 
 
-Note: the Annotator community hosts its code on [GitHub](https://wiki.apache.org/incubator/GitHub) as part of the "openannotation" organization. Randall Leeds also uses [GitHub](https://wiki.apache.org/incubator/GitHub) for his dom-anchor-* libraries as does Rob Sanderson for his Web Annotation Protocol implementation. These are all potential code inputs to be considered for reuse or continuation by this community. 
+Note: the Annotator community hosts its code on GitHub as part of the "openannotation" organization. Randall Leeds also uses GitHub for his dom-anchor-* libraries as does Rob Sanderson for his Web Annotation Protocol implementation. These are all potential code inputs to be considered for reuse or continuation by this community. 
 
 *   [http://github.com/openannotation/annotator](http://github.com/openannotation/annotator) 
 
@@ -258,7 +256,7 @@ Note: the Annotator community hosts its code on [GitHub](https://wiki.apache.org
 
 #### Issue Tracking
 
-The Annotator community would prefer to continue using [GitHub](https://wiki.apache.org/incubator/GitHub) Issues if that is a possibility. 
+The Annotator community would prefer to continue using GitHub Issues if that is a possibility. 
 
 #### Other Resources
 
@@ -299,19 +297,14 @@ The Annotator community would prefer to continue using [GitHub](https://wiki.apa
 *   Nick Stenning of The [Hypothes.is](http://Hypothes.is) Project 
 *   Randall Leeds of Medal 
 *   Benjamin Young of Wiley 
-*   Oliver Sauter of [WorldBrain](https://wiki.apache.org/incubator/WorldBrain).io 
-
+*   Oliver Sauter of [WorldBrain](http://WorldBrain.io/)
 *   Aron Carroll of Dropbox, Inc. 
-*   Andrew Magliozzi of [AdmitHub](https://wiki.apache.org/incubator/AdmitHub).com 
-
-*   Mariano Giagante of [WorldBrain](https://wiki.apache.org/incubator/WorldBrain).io 
-
-*   Luke Murphy of [WorldBrain](https://wiki.apache.org/incubator/WorldBrain).io 
-
+*   Andrew Magliozzi of [AdmitHub](http://AdmitHub.com/)
+*   Mariano Giagante of [WorldBrain](http://worldbrain.io/)
+*   Luke Murphy of [WorldBrain](http://worldbrain.io/)
 *   T B Dinesh of [Janastu.org](http://Janastu.org) 
 *   Rob Sanderson of J. Paul Getty Trust 
 *   Rebecca Sutton Koeser of Emory University Library & IT Services, Emory University 
-
 *   Robert Casties of Max Planck Institute for the History of Science
 *   Amanda Visconti of Purdue University
 
@@ -325,7 +318,7 @@ The Annotator community would prefer to continue using [GitHub](https://wiki.apa
 
 *   Nick Kew
 *   Jim Jagielski
-*   Brian [McCallister](https://wiki.apache.org/incubator/McCallister)
+*   Brian McCallister
 
 #### Sponsoring Entity
 
