@@ -9,3 +9,8 @@ The [[Planning page|Planning]] has our basic road map (for now). Please send you
 ## Promising [[Demos|Demos]]
 
 We're going to need some Promising [[Demos|Demos]] to entice the passerby.
+
+## Friends and Neighbors
+
+* [[Other Web Annotation Projects]] - other folks using Web Annotation Data Model documents as input or output
+* [[LDP and Web Annotation Protocol Implementations]]
