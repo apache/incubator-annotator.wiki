@@ -1,0 +1,8 @@
+### [Advene](https://www.advene.org/)
+> The Advene project (Annotate Digital Video, Exchange on the NEt) aims
+at providing a model and a format to share annotations about digital
+video documents (movies, courses, conferences...), as well as tools to
+edit and visualize the hypervideos generated from both the annotations
+and the audiovisual documents.
+* repo: https://github.com/oaubert/advene
+* [exports](https://github.com/oaubert/advene/blob/master/lib/advene/plugins/webannotation_export.py) Web Annotation Data Model documents and collections
