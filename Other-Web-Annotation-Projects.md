@@ -6,3 +6,10 @@ edit and visualize the hypervideos generated from both the annotations
 and the audiovisual documents.
 * repo: https://github.com/oaubert/advene
 * [exports](https://github.com/oaubert/advene/blob/master/lib/advene/plugins/webannotation_export.py) Web Annotation Data Model documents and collections
+* annotates video
+
+### [Recagito](https://recogito.pelagios.org/)
+> Semantic Annotation Without the Pointy Brackets
+* repo: https://github.com/pelagios/recogito2
+* [exports](https://recogito.pelagios.org/help/tutorial) Web Annotations
+* annotates image and text
