@@ -1,12 +1,13 @@
 > Apache Annotator provides annotation enabling code for browsers, servers, and humans.
 
-Annotator has been incubating since 2016-08-30 following this [[proposal|Proposal]] ([original location](https://wiki.apache.org/incubator/AnnotatorProposal)).
+The main places for information are the website <https://annotator.apache.org>, and [developer mailing list](https://lists.apache.org/list.html?dev@annotator.apache.org). This wiki is mainly used for keeping shared notes and collaborative drafting.
 
-## [[Planning|Planning]]
+## About this project
 
-The [[Planning page|Planning]] has our basic road map (for now). Please send your feedback to the dev@ list! We'd love to hear from you!
+* A preliminary [[Project overview]].
+* The [[Planning]] page sketches a possible road map.
+* Annotator has been incubating since 2016-08-30 following this [[Proposal]].
 
-## Friends and Neighbors
+## About related projects
 
 * [[Other Web Annotation Projects]] - other folks using Web Annotation Data Model documents as input or output
-* [[LDP and Web Annotation Protocol Implementations]]
