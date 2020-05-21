@@ -10,7 +10,7 @@ Releases should be made from the master branch or, in the case of patch releases
 
 ``` shell-session 
 $ git tag -s vX.Y.Z-rc.N -m "vX.Y.Z-rc.N"
-$ git push origin --tags
+$ git push origin tag vX.Y.Z-rc.N
 ```
 
 Run `make distsign` to build a tarball with checksums and a detached signature.
@@ -44,7 +44,7 @@ Tag the candidate with the version number:
 ``` shell-session
 $ git checkout vX.Y.Z-rc.N
 $ git tag -s vX.Y.Z -m "vX.Y.Z"
-$ git push origin --tags
+$ git push origin tag vX.Y.Z
 ```
 
 Rename the release files:
