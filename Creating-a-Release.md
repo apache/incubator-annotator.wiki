@@ -6,7 +6,7 @@ Apache Annotator (incubating) follows Apache Software Foundation policy<sup>[1]<
 
 ## Creating a Release Candidate
 
-Releases should be made from the master branch or, in the case of patch releases, a maintenance branch named for its major and minor version numbers, e.g. "0.1.x". Check out the relevant branch and ensure that the working tree is clean. Run `make check` to verify that the automated code quality checks all pass. Create a signed tag with a version number that identifies the release candidate:
+Releases should be made from a release branch named for its major and minor version numbers, e.g. "v0.1.x". Check out the relevant branch and ensure that the working tree is clean. Run `make check` to verify that the automated code quality checks all pass. Create a signed tag with a version number that identifies the release candidate:
 
 ``` shell-session 
 $ git tag -s vX.Y.Z-rc.N -m "vX.Y.Z-rc.N"
