@@ -13,6 +13,8 @@ $ mkdir /tmp/annotator
 $ cd /tmp/annotator
 ```
 
+Delete this directory after testing the release candidate to remove all files that exist as a result of following these instructions.
+
 Download the release candidate tarball and its associated signatures and checksums:
 
 ``` shell-session
