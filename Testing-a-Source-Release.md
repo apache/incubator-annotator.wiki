@@ -19,7 +19,7 @@ Download the release candidate tarball and its associated signatures and checksu
 
 ``` shell-session
 $ curl -O https://dist.apache.org/repos/dist/dev/incubator/annotator/source/X.Y.Z/rc.N/apache-annotator-X.Y.Z-rc.N-incubating.tar.gz
-$ curl -O https://dist.apache.org/repos/dist/dev/incubator/annotator/source/X.Y.Z/rc.N/apache-annotator-X.Y.Z-rc-incubating.N.tar.gz.asc
+$ curl -O https://dist.apache.org/repos/dist/dev/incubator/annotator/source/X.Y.Z/rc.N/apache-annotator-X.Y.Z-rc.N-incubating.tar.gz.asc
 $ curl -O https://dist.apache.org/repos/dist/dev/incubator/annotator/source/X.Y.Z/rc.N/apache-annotator-X.Y.Z-rc.N-incubating.tar.gz.sha256
 $ curl -O https://dist.apache.org/repos/dist/dev/incubator/annotator/source/X.Y.Z/rc.N/apache-annotator-X.Y.Z-rc.N-incubating.tar.gz.sha512
 ```
@@ -56,7 +56,7 @@ The Apache Annotator (incubating) project distributes release tarballs that are 
 Unpack the tarball and change the current working directory to be that of the unpacked source:
 
 ``` shell-session
-$ tar xzf apache-annotator-X.Y.Z-rc.N-incuabting.tar.gz
+$ tar xzf apache-annotator-X.Y.Z-rc.N-incubating.tar.gz
 $ cd apache-annotator-X.Y.Z-incubating
 ```
 
