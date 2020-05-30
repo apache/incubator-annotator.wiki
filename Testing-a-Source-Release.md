@@ -13,8 +13,6 @@ $ mkdir /tmp/annotator
 $ cd /tmp/annotator
 ```
 
-Delete this directory after testing the release candidate to remove all files that exist as a result of following these instructions.
-
 Download the release candidate tarball and its associated signatures and checksums:
 
 ``` shell-session
@@ -101,3 +99,7 @@ $ make check
 ```
 
 Inspect the output for any errors or failures and bring any issues to the mailing list.
+
+## Finishing Up
+
+Delete the `/tmp/annotator` directory to remove all files that result from following these instructions. Submit your vote on the mailing list thread to approve or disapprove of the release. Voting participation is greatly appreciated by the community.
