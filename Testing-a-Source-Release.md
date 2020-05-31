@@ -77,7 +77,7 @@ The output should say "vX.Y.Z-rc.N" exactly, with no additional suffixes.
 Fetch the full history of the release branch:
 
 ``` shell-session
-$ get fetch --tags --unshallow
+$ get fetch --unshallow origin tag vX.Y.Z-rc.N
 ```
 
 Check the output to ensure that no remote tags are rejected. If a remote tag is rejected it means that the local tag does match the remote tag. Notify the failing list of any issues.
