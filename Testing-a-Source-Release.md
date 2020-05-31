@@ -58,7 +58,15 @@ $ tar xzf apache-annotator-X.Y.Z-rc.N-incubating.tar.gz
 $ cd apache-annotator-X.Y.Z-incubating
 ```
 
-Check that the current HEAD of the git repository is tagged:
+Check that the remote repository is correctly configured:
+
+``` shell-session
+$ git remote show origin
+```
+
+The output should show the repository as `https://github.com/apache/incubator-annotator` and a single, local branch tracking a remote branch of the same name. Both branches should be named for the minor version of the release, e.g. "vX.Y.x".
+
+Check that the current commit is correctly tagged:
 
 ``` shell-session
 $ git describe
@@ -66,21 +74,13 @@ $ git describe
 
 The output should say "vX.Y.Z-rc.N" exactly, with no additional suffixes.
 
-Check that the remote repository is correctly configured:
+Fetch the full history of the release branch:
 
 ``` shell-session
-$ git remote show origin
+$ get fetch --tags --unshallow
 ```
 
-The output should show the repository as `https://github.com/apache/incubator-annotator`.
-
-Check that the tag matches the tag from the remote repository by fetching it:
-
-``` shell-session
-$ get fetch origin tag vX.Y.Z-rc.N
-```
-
-There should be no output if the local tag matches the remote tag.
+Check the output to ensure that no remote tags are rejected. If a remote tag is rejected it means that the local tag does match the remote tag. Notify the failing list of any issues.
 
 Check that the working directory is clean, containing only the files under version control:
 
