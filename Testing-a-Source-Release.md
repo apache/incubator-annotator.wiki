@@ -64,7 +64,7 @@ Check that the remote repository is correctly configured:
 $ git remote show origin
 ```
 
-The output should show the repository as `https://github.com/apache/incubator-annotator` and a single, local branch tracking a remote branch of the same name. Both branches should be named for the minor version of the release, e.g. "vX.Y.x".
+The output should show the repository as `https://github.com/apache/incubator-annotator.git` and a single, local branch tracking a remote branch of the same name. Both branches should be named for the minor version of the release, e.g. "vX.Y.x".
 
 Check that the current commit is correctly tagged:
 
