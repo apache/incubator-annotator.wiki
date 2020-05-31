@@ -104,10 +104,10 @@ Inspect the output for any errors or failures and bring any issues to the mailin
 
 Releases should include LICENSE and NOTICE files that follow the conventions of Apache Software Foundation projects. As the project is still under incubation, releases should also contain a DISCLAIMER-WIP file. Despite the work-in-progress disclaimer, it is the intention of the project to fully adhere to Apache Software Foundation policy.
 
-Help ensure that the project is adhering to policy by using the Apache Rat<sup>[2]</sup> tool to check license headers:
+Help ensure that the project is adhering to policy by using the Apache Rat<sup>[2]</sup> tool to check license headers (replacing the path to the Apache Rat file as appropriate):
 
 ``` shell-session
-$ java -jar apache-rat-0.13.jar -E .ratignore -d .
+$ java -jar ~/.local/share/apache-rat-0.13.jar -E .ratignore -d .
 ```
 
 Raise any issues or questions on the mailing list.
