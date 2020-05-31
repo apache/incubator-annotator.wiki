@@ -100,6 +100,18 @@ $ make check
 
 Inspect the output for any errors or failures and bring any issues to the mailing list.
 
+## Verifying the License Notifications of the Source Release
+
+Releases should include LICENSE and NOTICE files that follow the conventions of Apache Software Foundation projects. As the project is still under incubation, releases should also contain a DISCLAIMER-WIP file. Despite the work-in-progress disclaimer, it is the intention of the project to fully adhere to Apache Software Foundation policy.
+
+Help ensure that the project is adhering to policy by using the Apache Rat<sup>[2]</sup> tool to check license headers:
+
+``` shell-session
+$ java -jar apache-rat-0.13.jar -E .ratignore -d .
+```
+
+Raise any issues or questions on the mailing list.
+
 ## Finishing Up
 
 Delete the `/tmp/annotator` directory to remove all files that result from following these instructions. Submit your vote on the mailing list thread to approve or disapprove of the release. Voting participation is greatly appreciated by the community.
