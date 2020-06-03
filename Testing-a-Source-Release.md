@@ -77,7 +77,7 @@ The output should say "vX.Y.Z-rc.N" exactly, with no additional suffixes.
 Fetch the full history of the release candidate tag:
 
 ``` shell-session
-$ get fetch --unshallow origin tag vX.Y.Z-rc.N
+$ git fetch --unshallow origin tag vX.Y.Z-rc.N
 ```
 
 Check the output to ensure that the remote tag is not rejected. If the remote tag is rejected it means that the local tag does match the remote tag. Notify the failing list of any issues.
