@@ -11,4 +11,5 @@ The main places for information are the website <https://annotator.apache.org>, 
 
 ## About related projects
 
-* [[Other Web Annotation Projects]] - other folks using Web Annotation Data Model documents as input or output
+* [[Other Web Annotation Projects]] — other folks using Web Annotation Data Model documents as input or output
+* [[Annotation Formats]] — other than the W3C’s Web Annotation Data Model
