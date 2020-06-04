@@ -7,6 +7,7 @@ The main places for information are the website <https://annotator.apache.org>, 
 * A preliminary [[Project overview]].
 * The [[Planning]] page sketches a possible road map.
 * Annotator has been incubating since 2016-08-30 following this [[Proposal]].
+* Detailed instructions for [[Creating a Release]], and [[Testing a Source Release]].
 
 ## About related projects
 
