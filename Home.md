@@ -13,3 +13,4 @@ The main places for information are the website <https://annotator.apache.org>, 
 
 * [[Other Web Annotation Projects]] — other folks using Web Annotation Data Model documents as input or output
 * [[Annotation Formats]] — other than the W3C’s Web Annotation Data Model
+* [[Tech Radar]] — proposed or existing standards that may be useful for Annotator or other similar projects
