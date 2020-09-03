@@ -9,6 +9,7 @@ See [[Annotation Formats]].
 ### Text Fragments
 
 [Text Fragments](https://wicg.github.io/ScrollToTextFragment/) (previously “ScrollToTextFragment”); implemented in Chrome/Edge/Opera/… (see [caniuse](https://caniuse.com/#feat=url-scroll-to-text-fragment)).
+And also in a homemade [TypeScript implementation & polyfill](https://code.treora.com/gerben/text-fragments-ts).
 
 `#:~:text=[prefix-,]textStart[,textEnd][,-suffix]`
 
