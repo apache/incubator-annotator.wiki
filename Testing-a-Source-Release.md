@@ -112,6 +112,8 @@ $ java -jar ~/.local/share/apache-rat-0.13.jar -E .ratignore -d .
 
 Raise any issues or questions on the mailing list.
 
+[2]: https://creadur.apache.org/rat/ "Release Audit Tool"
+
 ## Finishing Up
 
 Delete the `/tmp/annotator` directory to remove all files that result from following these instructions. Submit your vote on the mailing list thread to approve or disapprove of the release. Voting participation is greatly appreciated by the community.
