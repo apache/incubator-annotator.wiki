@@ -66,6 +66,12 @@ $ git remote show origin
 
 The output should show the repository as `https://github.com/apache/incubator-annotator.git` and a single, local branch tracking a remote branch of the same name. Both branches should be named for the minor version of the release, e.g. "vX.Y.x".
 
+Fetch the full history of the release candidate tag:
+
+``` shell-session
+$ git fetch --unshallow origin tag vX.Y.Z-rc.N
+```
+
 Check that the current commit is correctly tagged:
 
 ``` shell-session
@@ -73,14 +79,6 @@ $ git describe
 ```
 
 The output should say "vX.Y.Z-rc.N" exactly, with no additional suffixes.
-
-Fetch the full history of the release candidate tag:
-
-``` shell-session
-$ git fetch --unshallow origin tag vX.Y.Z-rc.N
-```
-
-Check the output to ensure that the remote tag is not rejected. If the remote tag is rejected it means that the local tag does match the remote tag. Notify the failing list of any issues.
 
 Check that the working directory is clean, containing only the files under version control:
 
