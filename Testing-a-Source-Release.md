@@ -88,16 +88,6 @@ $ git status --ignored
 
 The output should include "nothing to commit, working tree clean".
 
-## Verifying the Correctness of the Source Release
-
-Source releases should build and pass all automated tests:
-
-``` shell-session
-$ make check
-```
-
-Inspect the output for any errors or failures and bring any issues to the mailing list.
-
 ## Verifying the License Notifications of the Source Release
 
 Releases should include LICENSE and NOTICE files that follow the conventions of Apache Software Foundation projects. As the project is still under incubation, releases should also contain a DISCLAIMER-WIP file. Despite the work-in-progress disclaimer, it is the intention of the project to fully adhere to Apache Software Foundation policy.
@@ -111,6 +101,17 @@ $ java -jar ~/.local/share/apache-rat-0.13.jar -E .ratignore -d .
 Raise any issues or questions on the mailing list.
 
 [2]: https://creadur.apache.org/rat/ "Release Audit Tool"
+
+## Verifying the Correctness of the Source Release
+
+Source releases should build and pass all automated tests:
+
+``` shell-session
+$ yarn build
+$ make check
+```
+
+Inspect the output for any errors or failures and bring any issues to the mailing list.
 
 ## Finishing Up
 
