@@ -107,6 +107,7 @@ Raise any issues or questions on the mailing list.
 Source releases should build and pass all automated tests:
 
 ``` shell-session
+$ yarn install
 $ yarn build
 $ make check
 ```
