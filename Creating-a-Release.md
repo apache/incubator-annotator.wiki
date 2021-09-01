@@ -62,7 +62,9 @@ Add the release files to the Apache distribution site:
 $ svn co https://dist.apache.org/repos/dist/release/incubator/annotator/source release
 $ mkdir release/X.Y.Z
 $ cp apache-annotator-X.Y.Z-incubating.tar.gz* release/X.Y.Z
+$ svn add release/X.Y.Z
 $ svn propset svn:mime-type text/plain release/X.Y.Z/*.gz.asc release/X.Y.Z/*.gz.sha*
+$ cd release
 $ svn ci -m "Add Annotator X.Y.Z release files"
 ```
 
