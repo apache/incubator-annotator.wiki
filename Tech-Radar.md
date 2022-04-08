@@ -8,7 +8,7 @@ See [[Annotation Formats]].
 
 ### Potentially useful JS&TS packages
 
-See [[Relevant TS&JS modules]].
+See [Relevant TS&JS modules](Relevant-TS&JS-modules).
 
 
 ### Text Fragments
