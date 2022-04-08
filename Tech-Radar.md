@@ -6,6 +6,11 @@ Some existing or proposed browser APIs, web standards, modules, or other resourc
 See [[Annotation Formats]].
 
 
+### Potentially useful JS/TS packages
+
+See [[Relevant TS/JS modules]].
+
+
 ### Text Fragments
 
 [Text Fragments](https://wicg.github.io/ScrollToTextFragment/) (previously “ScrollToTextFragment”); implemented in Chrome/Edge/Opera/… (see [caniuse](https://caniuse.com/#feat=url-scroll-to-text-fragment)).
