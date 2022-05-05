@@ -49,53 +49,35 @@ $ sha512sum --check apache-annotator-*.tar.gz.sha512
 
 ## Verifying the Contents of a Release Candidate
 
-The Apache Annotator (incubating) project distributes release tarballs that are shallow clones of the git source control repository, making it easy to verify that the release contents contain the correct code.
 
-Unpack the tarball and change the current working directory to be that of the unpacked source:
+Unpack the tarball:
 
 ``` shell-session
 $ tar xzf apache-annotator-X.Y.Z-rc.N-incubating.tar.gz
-$ cd apache-annotator-X.Y.Z-incubating
 ```
 
-Check that the remote repository is correctly configured:
+Clone the upstream source at the release candidate tag:
 
 ``` shell-session
-$ git remote show origin
+$ git clone --single-branch --branch vX.Y.Z-rc.N https://github.com/apache/incubator-annotator.git repo
 ```
 
-The output should show the repository as `https://github.com/apache/incubator-annotator.git` and a single, local branch tracking a remote branch of the same name. Both branches should be named for the minor version of the release, e.g. "vX.Y.x".
-
-Fetch the full history of the release candidate tag:
+Compare the contents of the tarball and the repository:
 
 ``` shell-session
-$ git fetch --unshallow origin tag vX.Y.Z-rc.N
+$ diff -r apache-annotator-X.Y.Z-incubating repo
 ```
 
-Check that the current commit is correctly tagged:
-
-``` shell-session
-$ git describe
-```
-
-The output should say "vX.Y.Z-rc.N" exactly, with no additional suffixes.
-
-Check that the working directory is clean, containing only the files under version control:
-
-``` shell-session
-$ git status --ignored
-```
-
-The output should include "nothing to commit, working tree clean".
+The output should show several files that are only in the repository and not in the distribution. If there is any doubt as to the correctness of this result, ask for clarification on the vote thread.
 
 ## Verifying the License Notifications of the Source Release
 
 Releases should include LICENSE and NOTICE files that follow the conventions of Apache Software Foundation projects. As the project is still under incubation, releases should also contain a DISCLAIMER-WIP file. Despite the work-in-progress disclaimer, it is the intention of the project to fully adhere to Apache Software Foundation policy.
 
-Help ensure that the project is adhering to policy by using the Apache Rat<sup>[2]</sup> tool to check license headers (replacing the path to the Apache Rat file as appropriate):
+If you'd like to help ensure that the project is adhering to policy by using the Apache Rat<sup>[2]</sup> tool to check license headers (replacing the path to the Apache Rat file as appropriate):
 
 ``` shell-session
-$ java -jar ~/.local/share/apache-rat-0.13.jar -E .ratignore -d .
+$ java -jar ~/.local/share/apache-rat-0.13.jar -E repo/.ratignore -d apache-annotator-X.Y.Z-incubating
 ```
 
 Raise any issues or questions on the mailing list.
@@ -107,8 +89,7 @@ Raise any issues or questions on the mailing list.
 Source releases should build and pass all automated tests:
 
 ``` shell-session
-$ yarn install
-$ yarn build
+$ cd apache-annotator-X.Y.Z-incubating
 $ make check
 ```
 
@@ -116,4 +97,4 @@ Inspect the output for any errors or failures and bring any issues to the mailin
 
 ## Finishing Up
 
-Delete the `/tmp/annotator` directory to remove all files that result from following these instructions. Submit your vote on the mailing list thread to approve or disapprove of the release. Voting participation is greatly appreciated by the community.
+Delete the `/tmp/annotator` directory to remove all files that result from following these instructions. Submit your vote on the mailing list thread to approve or disapprove of the release. Voting participation is greatly appreciated by the community. Thank you!
