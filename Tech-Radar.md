@@ -6,6 +6,11 @@ Some existing or proposed browser APIs, web standards, modules, or other resourc
 See [[Annotation Formats]].
 
 
+### Annotation software/projects
+
+See [[Other Web Annotation Projects]].
+
+
 ### Potentially useful JS&TS packages
 
 See [Relevant TS&JS modules](Relevant-TS&JS-modules).
