@@ -19,3 +19,10 @@ and the audiovisual documents.
 * repo: https://github.com/pelagios/recogito2 Apache-2.0
 * [exports](https://recogito.pelagios.org/help/tutorial) Web Annotations
 * annotates image and text
+
+### [Simple Annotation Server](https://github.com/jankaszel/simple-annotation-server)
+
+> This is a very simple annotation server intended for testing purposes, implementing both the [Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/) as well as the [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) with simple REST-based user management. The server is written in JavaScript and runs in [Node.js](https://nodejs.org/en/), running an in-process LevelDB database.
+
+* MIT licensed
+* Gerben’s [web-annotation-discovery-server](https://code.treora.com/gerben/web-annotation-discovery-server) is a fork of this.
