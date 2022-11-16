@@ -25,4 +25,14 @@ and the audiovisual documents.
 > This is a very simple annotation server intended for testing purposes, implementing both the [Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/) as well as the [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) with simple REST-based user management. The server is written in JavaScript and runs in [Node.js](https://nodejs.org/en/), running an in-process LevelDB database.
 
 * MIT licensed
-* Gerben’s [web-annotation-discovery-server](https://code.treora.com/gerben/web-annotation-discovery-server) is a fork of this.
+* Gerben’s [web-annotation-discovery-server](https://code.treora.com/gerben/web-annotation-discovery-server) (see below) is a fork of this.
+
+
+## [Web Annotation Discovery](https://code.treora.com/gerben/web-annotation-discovery)
+
+*(note I’m adding my own project here, for completeness)*
+
+> a simple mechanism for using [Web Annotation](https://www.w3.org/annotation/) in web browsers. The envisioned outcome is that people can discover annotation sources and subscribe to annotation ‘feeds’ while browsing the web, then view the annotations on other pages they visit.
+
+* By Gerben (Apache Annotator committer)
+* Includes a [server](https://code.treora.com/gerben/web-annotation-discovery-server) based on simple-annotation-server (see above), and a [browser extension](https://code.treora.com/gerben/web-annotation-discovery-webextension).
