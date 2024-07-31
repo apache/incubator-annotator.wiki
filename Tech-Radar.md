@@ -59,8 +59,11 @@ One use case: “Calculating element visibility” → helpful for lazy loading/
 
 ### CSS custom highlight API
 
-https://drafts.csswg.org/css-highlight-api-1/ “a mechanism for styling arbitrary ranges of a document identified by script.”
+https://www.w3.org/TR/css-highlight-api-1/ “a mechanism for styling arbitrary ranges of a document identified by script.”
 *(see [issue #54](https://github.com/apache/incubator-annotator/issues/54))*
+https://developer.mozilla.org/en-US/docs/Web/API/CSS_Custom_Highlight_API
+
+Could replace, or be used in, our `highlightText()` function; using `<mark>` elements could become a fallback. See [comment on issue #135](https://github.com/apache/incubator-annotator/pull/135#issuecomment-2081254311)
 
 ```
 // CSS
@@ -71,6 +74,9 @@ https://drafts.csswg.org/css-highlight-api-1/ “a mechanism for styling arbitra
 const range = matchAnnotation(…);
 CSS.highlights.add(new Highlight("example-highlight", range));
 ```
+
+### Highlight API
+
 
 
 ### WorkerDOM
